@@ -1,0 +1,56 @@
+
+# Python virtual environments
+.venv/
+.venv_clean/
+venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# API keys and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# Vector database
+vector_db/
+vector_db_backup_*/
+
+# Research checkpoints
+checkpoints/
+*.db
+*.sqlite
+*.sqlite3
+
+# Local research documents
+data/documents/*
+!data/documents/.gitkeep
+
+# Backup files
+requirements_backup.txt
+requirements_before_checkpoint.txt
+app_backup.py
+*.bak
+
+# Logs
+*.log
+
+# IDE configuration
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Generated research reports
+outputs/
+
+# Development backup files
+*_backup.py
+*_before_*.py
